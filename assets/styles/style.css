@@ -627,3 +627,69 @@ body{
 .dark-mode-header { 
     background-color: #244484;
 }
+/*Paginas legales (politica de privacidad)*/
+body.pagina-legal{
+    grid-template:
+        "header" 100px
+        "main" auto
+        "footer" 150px / 100%;
+}
+
+.legal{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 10px;
+    min-height: auto;
+}
+
+.legal-titulo{
+    text-align: center;
+    width: 100%;
+    max-width: 800px;
+}
+
+.legal-fecha{
+    opacity: .7;
+    font-size: .9rem;
+}
+
+.legal-card{
+    width: 100%;
+    max-width: 800px;
+    text-align: left;
+}
+
+.legal-card h3{
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+}
+
+.legal-card ul,
+.legal-card ol{
+    padding-left: 22px;
+    margin: 10px 0;
+    line-height: 1.75rem;
+}
+
+.legal-card .card-body div{
+    padding: 0;
+}
+
+.legal-volver{
+    padding: 10px 0;
+}
+
+@media (min-width: 900px){
+    body.pagina-legal{
+        grid-template:
+            "header" 100px
+            "main" auto
+            "footer" 150px / 100%;
+    }
+
+    .legal{
+        min-height: auto;
+    }
+}
